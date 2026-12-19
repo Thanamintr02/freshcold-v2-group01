@@ -71,10 +71,16 @@ ColdStore-v1 เป็นโปรแกรมจัดการคลังส�
 - ใน Outbound ทดลองจำนวนที่น้อยกว่าหรือเท่ากับสต็อก และจำนวนที่มากกว่าสต็อก
 - ใน Sensor เนื่องจากใช้ `random` ผลแต่ละครั้งอาจต่างกัน ให้รันซ้ำจนพบกรณีอุณหภูมิสูงกว่า `temp_max` หากต้องการหลักฐานเส้นทางเพิ่ม penalty
 
-**หลักฐานที่ต้องแนบจากการทดลองจริง**
-- ภาพ Debugger ที่ Breakpoint ของ Inbound พร้อม Variables และ Call Stack
-- ภาพ Debugger ที่บรรทัดตัดสต็อกของ Outbound พร้อมค่าก่อน/หลัง
-- ภาพ Debugger ที่ Sensor loop พร้อม `reading`, `prod` และ Call Stack
+### ภาพ Debugger ที่ Breakpoint ของ Inbound พร้อม Variables และ Call Stack
+ ![Inbound](screenshots/Inbound.png)
+### ภาพ Debugger ที่บรรทัดตัดสต็อกของ Outbound พร้อมค่าก่อน/หลัง
+ - #### Before
+![Before](screenshots/outbound-before.png)
+ - #### After
+![After](screenshots/outbound-after.png)
+### ภาพ Debugger ที่ Sensor loop พร้อม `reading`, `prod` และ Call Stack
+![Sensor](screenshots/sensor.png)
+ 
 
 **ข้อจำกัดของการวิเคราะห์:** รายงานนี้ระบุตำแหน่ง Breakpoint และค่าที่ควรติดตามจาก Source Code แต่ไม่ได้อ้างว่าได้รัน Debugger หรือจับภาพหน้าจอแทนนักศึกษาแล้ว
 
@@ -161,11 +167,11 @@ Code Smell ที่ระบุ 8 รายการสะท้อนปัญ
 
 ก่อนส่งให้กลุ่มเติมหลักฐานจากการทดลองจริงดังนี้
 
-- [ ] Screenshot 1: Inbound Breakpoint — Variables และ Call Stack
-- [ ] Screenshot 2: Outbound Breakpoint — จำนวนสินค้าก่อนและหลังตัดสต็อก
-- [ ] Screenshot 3: Sensor Breakpoint — Reading, Product และ Call Stack
-- [ ] ตรวจสอบเลขบรรทัดกับไฟล์ที่อยู่ใน Branch ปัจจุบัน
-- [ ] Export/ตรวจสอบ PDF และ Markdown
+- [x] Screenshot 1: Inbound Breakpoint — Variables และ Call Stack
+- [x] Screenshot 2: Outbound Breakpoint — จำนวนสินค้าก่อนและหลังตัดสต็อก
+- [x] Screenshot 3: Sensor Breakpoint — Reading, Product และ Call Stack
+- [x] ตรวจสอบเลขบรรทัดกับไฟล์ที่อยู่ใน Branch ปัจจุบัน
+- [x] Export/ตรวจสอบ PDF และ Markdown
 
 ### Git workflow
 
