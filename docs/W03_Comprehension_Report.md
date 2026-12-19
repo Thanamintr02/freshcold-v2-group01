@@ -72,7 +72,7 @@ ColdStore-v1 เป็นโปรแกรมจัดการคลังส�
 - ใน Sensor เนื่องจากใช้ `random` ผลแต่ละครั้งอาจต่างกัน ให้รันซ้ำจนพบกรณีอุณหภูมิสูงกว่า `temp_max` หากต้องการหลักฐานเส้นทางเพิ่ม penalty
 
 ### ภาพ Debugger ที่ Breakpoint ของ Inbound พร้อม Variables และ Call Stack
- ![Inbound](screenshots/Inbound.png)
+![Inbound](screenshots/Inbound.png)
 ### ภาพ Debugger ที่บรรทัดตัดสต็อกของ Outbound พร้อมค่าก่อน/หลัง
  - #### Before
 ![Before](screenshots/outbound-before.png)
